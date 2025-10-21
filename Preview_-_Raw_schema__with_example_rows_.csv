@@ -1,0 +1,4 @@
+response_id,timestamp,establishment_type,outlets_count,tickets_per_day,current_loyalty,loyalty_type,pain_points,measures_impact,interest_score,modules_priority,optional_features,usage_frequency,willingness_to_pay_bucket,pricing_model_preference,trial_length,acquisition_channel,support_need,city,notes
+EXAMPLE-1,2025-10-21,Restaurant,1,51-150,Non,,Mise en place; Manque de reporting,Rarement,5,Config; Offres; Reporting,Export; Personnalisation,Hebdomadaire,26-45 DT,Boutique,30j,Publicité en ligne,Base de connaissance,Tunis,Client très intéressé
+EXAMPLE-2,2025-10-21,Café,2-3,0-50,Oui,Carte tampons,Suivi points; Manque de temps,Parfois,4,Offres; Reporting,Audit,Quotidien,0-25 DT,Boutique,14j,Recommandation,Chat email,Sousse,
+EXAMPLE-3,2025-10-21,Boulangerie,1,151-300,Oui,Points,Manque de reporting,Jamais,3,Reporting,Export,Mensuel,46-69 DT,Hybride,7j,Réseaux pro,Visio onboarding,Sfax,Souhaite démo
